@@ -1,0 +1,688 @@
+﻿escopo,periodo,verificacao,situacao,diferenca,tolerancia,descricao
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,19.026868999999998,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|ytd_3m|current_ytd,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,46.770452999999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T1/Reporte_Definitivo_Mzo_08_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,38.780972,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|ytd_6m|current_ytd,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,47.493738,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T2/Reporte_Defintivo_BMV_Jun_08_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,59.464594999999996,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|ytd_9m|current_ytd,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,52.547461999999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T3/Reporte_Definitivo_Sep_08_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,82.31711299999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|annual|current_ytd,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,58.505095,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2008/T4/Reporte_Dictaminado_Dic_08_Def_Esp_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,28.337453999999997,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|ytd_3m|current_ytd,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,100.69019399999999,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T1/Reporte_Definitivo_BMV_Marzo_09_Español_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,56.831083,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,97.43653599999999,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T2/Reporte_Definitivo_BMV_Junio_09_Español_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,86.352571,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,101.62702,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T3/Reporte_Definitivo_BMV_Septiembre_09_Español_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,116.353414,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,96.713991,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2009/T4/Reporte_Definitivo Dictaminado_BMV_Diciembre_09_Español_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,28.250377,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|instant|current_close,balance_sheet_equation,pass,0.0,94.585179,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T1/Reporte_Final_BMV_Marzo_10_Inglés.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,57.074566,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|instant|current_close,balance_sheet_equation,pass,0.0,107.24996999999999,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T2/Reporte_Definitivo_Ingles_BMV_Junio_10.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,86.688715,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,96.544327,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T3/Reporte_Definitvo_3er_Trim_BMV_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,117.163333,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,99.068569,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2010/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_10_Ingles_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,29.311507,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,99.152035,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T1/Reporte_Definitivo_BMV_Marzo_11_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,59.330433,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,106.332579,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T2/Reporte_Definitivo_BMV_Junio_11_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,91.87133,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|instant|current_close,balance_sheet_equation,pass,0.0,115.924793,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T3/Reporte_Definitivo_BMV_Septiembre_11_Inglés.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,133.732282,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,136.256076,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2011/T4/Reporte_Definitivo_BMV_Diciembre_11_Ingles_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,40.918551,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,40.918551,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,131.32378,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T1/Reporte_Definitivo_BMV_Marzo_12_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,84.25844699999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,43.265504,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,137.959485,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T2/Reporte_Definitivo_BMV_Junio_12_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,127.663934,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,43.447894999999995,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|instant|current_close,balance_sheet_equation,pass,0.0,134.352094,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T3/Reporte_Definitivo_BMV_Septiembre_12_Ingles.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,173.139341,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,45.278106,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|instant|current_close,balance_sheet_equation,pass,0.0,137.140363,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2012/T4/Reporte_Definitivo_Dictaminado_BMV_Diciembre_12_Ingles_v2.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,41.674464,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,41.674464,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|instant|current_close,balance_sheet_equation,pass,0.0,130.819012,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T1/Results BMV 1Q2013.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,85.129941,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,43.455476999999995,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|instant|current_close,balance_sheet_equation,pass,0.0,135.36759899999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T2/Results BMV 2Q2013.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,130.282307,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,45.152366,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|instant|current_close,balance_sheet_equation,pass,0.0,136.97787599999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2013/T3/Results BMV 3Q2013.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,41.979212,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,41.979212,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|instant|current_close,balance_sheet_equation,pass,0.0,134.348871,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T1/Results BMV 1Q2014.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,87.65431,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,45.539533999999996,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|instant|current_close,balance_sheet_equation,pass,0.0,162.247728,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T2/Results BMV 2Q2014.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,137.842175,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,50.153622,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|instant|current_close,balance_sheet_equation,pass,0.0,164.028123,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T3/Results BMV 3Q2014.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,187.051016,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,51.122042,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|instant|current_close,balance_sheet_equation,pass,0.0,177.11970499999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2014/T4/Results BMV 4Q2014.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,49.843053,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,49.843053,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|instant|current_close,balance_sheet_equation,pass,0.0,179.50365399999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T1/Results BMV 1Q2015.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,102.961698,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,53.092693,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|instant|current_close,balance_sheet_equation,pass,0.0,184.480866,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T2/Results BMV 2Q2015.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,159.312739,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,56.219141,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|instant|current_close,balance_sheet_equation,pass,0.0,200.354583,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T3/Results BMV 3Q2015.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,219.18633499999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,59.518857,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|instant|current_close,balance_sheet_equation,pass,0.0,199.632637,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2015/T4/Results BMV 4Q2015.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,56.638039,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|instant|current_close,balance_sheet_equation,pass,0.0,205.26464199999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T1/Results BMV 1Q2016.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,117.202269,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,60.626174,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|instant|current_close,balance_sheet_equation,pass,0.0,219.826948,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T2/Results BMV 2Q2016.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,182.12950899999998,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,64.784565,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|instant|current_close,balance_sheet_equation,pass,0.0,237.468546,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T3/Results BMV 3Q2016.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,252.14101,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,68.861918,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|instant|current_close,balance_sheet_equation,pass,0.0,245.16516099999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2016/T4/Results BMV 4Q2016.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,66.51051199999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|instant|current_close,balance_sheet_equation,pass,0.0,229.38833,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T1/Results BMV 1Q2017.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,131.194522,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,65.114553,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|instant|current_close,balance_sheet_equation,pass,0.0,218.77805899999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T2/Results BMV 2Q2017.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,196.584276,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,65.389754,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|instant|current_close,balance_sheet_equation,pass,0.0,225.306707,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T3/Results BMV 3Q2017.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,267.515405,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,70.931129,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|instant|current_close,balance_sheet_equation,pass,0.0,259.155441,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2017/T4/Results BMV 4Q2017.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,67.154129,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|instant|current_close,balance_sheet_equation,pass,0.0,244.74282599999998,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T1/Results BMV 1Q2018.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,139.566422,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,72.416617,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|instant|current_close,balance_sheet_equation,pass,0.0,266.343331,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T2/Results BMV 2Q2018.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,211.95672399999998,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,72.39030199999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|instant|current_close,balance_sheet_equation,pass,0.0,255.743679,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T3/Results BMV 3Q2018.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,288.26597399999997,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,76.30924999999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|instant|current_close,balance_sheet_equation,pass,0.0,263.316818,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2018/T4/Results BMV 4Q2018.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,69.57315299999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|instant|current_close,balance_sheet_equation,pass,0.0,282.491801,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T1/Results BMV 1Q2019.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,141.993778,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,72.32417199999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|instant|current_close,balance_sheet_equation,pass,0.0,281.820445,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T2/Results BMV 2Q2019.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,216.63394399999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,74.965171,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|instant|current_close,balance_sheet_equation,pass,0.0,297.976065,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T3/Results BMV 3Q2019.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,291.925823,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,75.457278,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|instant|current_close,balance_sheet_equation,pass,0.0,279.808389,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2019/T4/Results BMV 4Q2019.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,74.404084,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|instant|current_close,balance_sheet_equation,pass,0.0,354.29625599999997,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T1/Grupo-Bimbo-Reporte-Definitivo-BMV-XBRL-Ingles-Mzo-20.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,160.764729,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,86.41123999999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|instant|current_close,balance_sheet_equation,pass,0.0,331.841434,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_20.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,246.527806,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,85.800332,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|instant|current_close,balance_sheet_equation,pass,0.0,331.367235,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_20_0.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,331.050545,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,84.777773,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|instant|current_close,balance_sheet_equation,pass,0.0,307.65026,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2020/T4/Reporte_Definitivo_BMV_XBRL_Ingles_Dic_20.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,79.13635699999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|instant|current_close,balance_sheet_equation,pass,0.0,315.574549,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T1/Grupo-Bimbo-Reporte_Definitivo_BMV_XBRL_Ingles_Mzo_21.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,162.950106,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,83.788817,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|instant|current_close,balance_sheet_equation,pass,0.0,312.771192,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T2/Reporte_Definitivo_BMV_XBRL_Ingles_Jun_21.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,251.23832399999998,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,88.182074,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|instant|current_close,balance_sheet_equation,pass,0.0,325.887706,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T3/Reporte_Definitivo_BMV_XBRL_Ingles_Sep_21.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,348.88743999999997,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,97.444998,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|instant|current_close,balance_sheet_equation,pass,0.0,337.63947099999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2021/T4/Reporte_Definitivo_No_Dictaminado_BMV_XBRL_Inglés_Dic_21.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,93.32064199999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|instant|current_close,balance_sheet_equation,pass,0.0,337.74888999999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mzo_22.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,187.023274,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,96.43439599999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|instant|current_close,balance_sheet_equation,pass,0.0,339.080023,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_22.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,289.977788,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,102.821086,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|instant|current_close,balance_sheet_equation,pass,0.0,353.850037,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_22.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,398.70629299999996,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,108.995566,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|instant|current_close,balance_sheet_equation,pass,0.0,347.76359099999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2022/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_22.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,99.565443,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|instant|current_close,balance_sheet_equation,pass,0.0,338.20458299999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_23.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,199.904642,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,100.366142,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|instant|current_close,balance_sheet_equation,pass,0.0,333.324946,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_23.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,299.12988,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,99.181696,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|instant|current_close,balance_sheet_equation,pass,0.0,346.14444599999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_23.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,399.879277,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,101.88308699999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|instant|current_close,balance_sheet_equation,pass,0.0,348.10225299999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2023/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_23.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,93.22055499999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|instant|current_close,balance_sheet_equation,pass,0.0,363.595827,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_24.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,191.515235,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,98.08658899999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|instant|current_close,balance_sheet_equation,pass,0.0,379.93152399999997,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_24.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,297.85048,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,106.04635599999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|instant|current_close,balance_sheet_equation,pass,0.0,408.954232,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_24.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,408.334953,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,110.311897,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|instant|current_close,balance_sheet_equation,pass,0.0,416.80418599999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2024/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_24.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,103.72555799999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|instant|current_close,balance_sheet_equation,pass,0.0,429.18566899999996,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_25.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,211.066827,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,107.502529,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|instant|current_close,balance_sheet_equation,pass,0.0,414.568112,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_25.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|ytd_9m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|ytd_9m|current_ytd,income_statement_gross_profit,pass,0.0,318.24582799999996,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,107.420822,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|instant|current_close,balance_sheet_equation,pass,0.0,414.828033,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T3/Reporte_Definitivo_BMV_XBRL_Inglés_Sep_25.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|annual|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|annual|current_ytd,income_statement_gross_profit,pass,0.0,426.951694,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,108.688058,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|instant|current_close,balance_sheet_equation,pass,0.0,409.805162,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2025/T4/Reporte_Definitivo_BMV_XBRL_Inglés_Dic_25.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|ytd_3m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|ytd_3m|current_ytd,income_statement_gross_profit,pass,0.0,100.31874599999999,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|instant|current_close,balance_sheet_equation,pass,0.0,418.88280299999997,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T1/Reporte_Definitivo_BMV_XBRL_Inglés_Mar_26.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|ytd_6m|current_ytd,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|ytd_6m|current_ytd,income_statement_gross_profit,pass,0.0,105.025793,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|quarterly|current_quarter,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|quarterly|current_quarter,income_statement_gross_profit,pass,0.0,107.388514,Receita = Custo + Lucro bruto
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|instant|current_close,balance_sheet_equation,pass,0.0,409.172953,Ativos = Passivos + Patrimônio
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|instant|current_close,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|ttm|current_ttm,balance_sheet_equation,not_applicable,,,Não aplicável: a demonstração balance_sheet não está presente neste grupo temporal.
+reported,data/raw/bmv_reports/2026/T2/Reporte_Definitivo_BMV_XBRL_Inglés_Jun_26.pdf|ttm|current_ttm,income_statement_gross_profit,not_applicable,,,Não aplicável: a demonstração income_statement não está presente neste grupo temporal.
+quarterly,2008-Q1,balance_sheet_equation,pass,0.0,46.770452999999996,Ativos = Passivos + Patrimônio
+quarterly,2008-Q1,income_statement_gross_profit,pass,0.0,19.026868999999998,Receita = Custo + Lucro bruto
+quarterly,2008-Q1,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2008-Q2,balance_sheet_equation,pass,0.0,47.493738,Ativos = Passivos + Patrimônio
+quarterly,2008-Q2,income_statement_gross_profit,pass,0.0,19.754103,Receita = Custo + Lucro bruto
+quarterly,2008-Q2,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2008-Q3,balance_sheet_equation,pass,0.0,52.547461999999996,Ativos = Passivos + Patrimônio
+quarterly,2008-Q3,income_statement_gross_profit,pass,0.0,20.683623,Receita = Custo + Lucro bruto
+quarterly,2008-Q3,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2008-Q4,balance_sheet_equation,pass,0.0,58.505095,Ativos = Passivos + Patrimônio
+quarterly,2008-Q4,income_statement_gross_profit,pass,0.0,22.852518,Receita = Custo + Lucro bruto
+quarterly,2008-Q4,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2009-Q1,balance_sheet_equation,pass,0.0,100.69019399999999,Ativos = Passivos + Patrimônio
+quarterly,2009-Q1,income_statement_gross_profit,pass,0.0,28.337453999999997,Receita = Custo + Lucro bruto
+quarterly,2009-Q1,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2009-Q2,balance_sheet_equation,pass,0.0,97.43653599999999,Ativos = Passivos + Patrimônio
+quarterly,2009-Q2,income_statement_gross_profit,pass,0.0,28.493629,Receita = Custo + Lucro bruto
+quarterly,2009-Q2,low_confidence_records,review,1,,"Há registros com confiança abaixo de 0,80; revisar antes da análise."
+quarterly,2009-Q3,balance_sheet_equation,pass,0.0,101.62702,Ativos = Passivos + Patrimônio
+quarterly,2009-Q3,income_statement_gross_profit,pass,0.0,29.521487999999998,Receita = Custo + Lucro bruto
+quarterly,2009-Q4,balance_sheet_equation,pass,0.0,96.713991,Ativos = Passivos + Patrimônio
+quarterly,2009-Q4,income_statement_gross_profit,pass,0.0,30.000843,Receita = Custo + Lucro bruto
+quarterly,2010-Q1,balance_sheet_equation,pass,0.0,94.585179,Ativos = Passivos + Patrimônio
+quarterly,2010-Q1,income_statement_gross_profit,pass,0.0,28.250377,Receita = Custo + Lucro bruto
+quarterly,2010-Q2,balance_sheet_equation,pass,0.0,107.24996999999999,Ativos = Passivos + Patrimônio
+quarterly,2010-Q2,income_statement_gross_profit,pass,0.0,28.824188999999997,Receita = Custo + Lucro bruto
+quarterly,2010-Q3,balance_sheet_equation,pass,0.0,96.544327,Ativos = Passivos + Patrimônio
+quarterly,2010-Q3,income_statement_gross_profit,pass,0.0,29.614148999999998,Receita = Custo + Lucro bruto
+quarterly,2010-Q4,balance_sheet_equation,pass,0.0,99.068569,Ativos = Passivos + Patrimônio
+quarterly,2010-Q4,income_statement_gross_profit,pass,0.0,30.474618,Receita = Custo + Lucro bruto
+quarterly,2011-Q1,balance_sheet_equation,pass,0.0,99.152035,Ativos = Passivos + Patrimônio
+quarterly,2011-Q1,income_statement_gross_profit,pass,0.0,29.311507,Receita = Custo + Lucro bruto
+quarterly,2011-Q2,balance_sheet_equation,pass,0.0,106.332579,Ativos = Passivos + Patrimônio
+quarterly,2011-Q2,income_statement_gross_profit,pass,0.0,30.018925999999997,Receita = Custo + Lucro bruto
+quarterly,2011-Q3,balance_sheet_equation,pass,0.0,115.924793,Ativos = Passivos + Patrimônio
+quarterly,2011-Q3,income_statement_gross_profit,pass,0.0,32.540897,Receita = Custo + Lucro bruto
+quarterly,2011-Q4,balance_sheet_equation,pass,0.0,136.256076,Ativos = Passivos + Patrimônio
+quarterly,2011-Q4,income_statement_gross_profit,pass,0.0,41.860952,Receita = Custo + Lucro bruto
+quarterly,2012-Q1,balance_sheet_equation,pass,0.0,131.32378,Ativos = Passivos + Patrimônio
+quarterly,2012-Q1,income_statement_gross_profit,pass,0.0,40.918551,Receita = Custo + Lucro bruto
+quarterly,2012-Q2,balance_sheet_equation,pass,0.0,137.959485,Ativos = Passivos + Patrimônio
+quarterly,2012-Q2,income_statement_gross_profit,pass,0.0,43.265504,Receita = Custo + Lucro bruto
+quarterly,2012-Q3,balance_sheet_equation,pass,0.0,134.352094,Ativos = Passivos + Patrimônio
+quarterly,2012-Q3,income_statement_gross_profit,pass,0.0,43.447894999999995,Receita = Custo + Lucro bruto
+quarterly,2012-Q4,balance_sheet_equation,pass,0.0,137.140363,Ativos = Passivos + Patrimônio
+quarterly,2012-Q4,income_statement_gross_profit,pass,0.0,45.278106,Receita = Custo + Lucro bruto
+quarterly,2013-Q1,balance_sheet_equation,pass,0.0,130.819012,Ativos = Passivos + Patrimônio
+quarterly,2013-Q1,income_statement_gross_profit,pass,0.0,41.674464,Receita = Custo + Lucro bruto
+quarterly,2013-Q2,balance_sheet_equation,pass,0.0,135.36759899999998,Ativos = Passivos + Patrimônio
+quarterly,2013-Q2,income_statement_gross_profit,pass,0.0,43.455476999999995,Receita = Custo + Lucro bruto
+quarterly,2013-Q3,balance_sheet_equation,pass,0.0,136.97787599999998,Ativos = Passivos + Patrimônio
+quarterly,2013-Q3,income_statement_gross_profit,pass,0.0,45.152366,Receita = Custo + Lucro bruto
+quarterly,2014-Q1,balance_sheet_equation,pass,0.0,134.348871,Ativos = Passivos + Patrimônio
+quarterly,2014-Q1,income_statement_gross_profit,pass,0.0,41.979212,Receita = Custo + Lucro bruto
+quarterly,2014-Q2,balance_sheet_equation,pass,0.0,162.247728,Ativos = Passivos + Patrimônio
+quarterly,2014-Q2,income_statement_gross_profit,pass,0.0,45.539533999999996,Receita = Custo + Lucro bruto
+quarterly,2014-Q3,balance_sheet_equation,pass,0.0,164.028123,Ativos = Passivos + Patrimônio
+quarterly,2014-Q3,income_statement_gross_profit,pass,0.0,50.153622,Receita = Custo + Lucro bruto
+quarterly,2014-Q4,balance_sheet_equation,pass,0.0,177.11970499999998,Ativos = Passivos + Patrimônio
+quarterly,2014-Q4,income_statement_gross_profit,pass,0.0,51.122042,Receita = Custo + Lucro bruto
+quarterly,2015-Q1,balance_sheet_equation,pass,0.0,179.50365399999998,Ativos = Passivos + Patrimônio
+quarterly,2015-Q1,income_statement_gross_profit,pass,0.0,49.843053,Receita = Custo + Lucro bruto
+quarterly,2015-Q2,balance_sheet_equation,pass,0.0,184.480866,Ativos = Passivos + Patrimônio
+quarterly,2015-Q2,income_statement_gross_profit,pass,0.0,53.092693,Receita = Custo + Lucro bruto
+quarterly,2015-Q3,balance_sheet_equation,pass,0.0,200.354583,Ativos = Passivos + Patrimônio
+quarterly,2015-Q3,income_statement_gross_profit,pass,0.0,56.219141,Receita = Custo + Lucro bruto
+quarterly,2015-Q4,balance_sheet_equation,pass,0.0,199.632637,Ativos = Passivos + Patrimônio
+quarterly,2015-Q4,income_statement_gross_profit,pass,0.0,59.518857,Receita = Custo + Lucro bruto
+quarterly,2016-Q1,balance_sheet_equation,pass,0.0,205.26464199999998,Ativos = Passivos + Patrimônio
+quarterly,2016-Q1,income_statement_gross_profit,pass,0.0,56.638039,Receita = Custo + Lucro bruto
+quarterly,2016-Q2,balance_sheet_equation,pass,0.0,219.826948,Ativos = Passivos + Patrimônio
+quarterly,2016-Q2,income_statement_gross_profit,pass,0.0,60.626174,Receita = Custo + Lucro bruto
+quarterly,2016-Q3,balance_sheet_equation,pass,0.0,237.468546,Ativos = Passivos + Patrimônio
+quarterly,2016-Q3,income_statement_gross_profit,pass,0.0,64.784565,Receita = Custo + Lucro bruto
+quarterly,2016-Q4,balance_sheet_equation,pass,0.0,245.16516099999998,Ativos = Passivos + Patrimônio
+quarterly,2016-Q4,income_statement_gross_profit,pass,0.0,68.861918,Receita = Custo + Lucro bruto
+quarterly,2017-Q1,balance_sheet_equation,pass,0.0,229.38833,Ativos = Passivos + Patrimônio
+quarterly,2017-Q1,income_statement_gross_profit,pass,0.0,66.51051199999999,Receita = Custo + Lucro bruto
+quarterly,2017-Q2,balance_sheet_equation,pass,0.0,218.77805899999998,Ativos = Passivos + Patrimônio
+quarterly,2017-Q2,income_statement_gross_profit,pass,0.0,65.114553,Receita = Custo + Lucro bruto
+quarterly,2017-Q3,balance_sheet_equation,pass,0.0,225.306707,Ativos = Passivos + Patrimônio
+quarterly,2017-Q3,income_statement_gross_profit,pass,0.0,65.389754,Receita = Custo + Lucro bruto
+quarterly,2017-Q4,balance_sheet_equation,pass,0.0,259.155441,Ativos = Passivos + Patrimônio
+quarterly,2017-Q4,income_statement_gross_profit,pass,0.0,70.931129,Receita = Custo + Lucro bruto
+quarterly,2018-Q1,balance_sheet_equation,pass,0.0,244.74282599999998,Ativos = Passivos + Patrimônio
+quarterly,2018-Q1,income_statement_gross_profit,pass,0.0,67.154129,Receita = Custo + Lucro bruto
+quarterly,2018-Q2,balance_sheet_equation,pass,0.0,266.343331,Ativos = Passivos + Patrimônio
+quarterly,2018-Q2,income_statement_gross_profit,pass,0.0,72.416617,Receita = Custo + Lucro bruto
+quarterly,2018-Q3,balance_sheet_equation,pass,0.0,255.743679,Ativos = Passivos + Patrimônio
+quarterly,2018-Q3,income_statement_gross_profit,pass,0.0,72.39030199999999,Receita = Custo + Lucro bruto
+quarterly,2018-Q4,balance_sheet_equation,pass,0.0,263.316818,Ativos = Passivos + Patrimônio
+quarterly,2018-Q4,income_statement_gross_profit,pass,0.0,76.30924999999999,Receita = Custo + Lucro bruto
+quarterly,2019-Q1,balance_sheet_equation,pass,0.0,282.491801,Ativos = Passivos + Patrimônio
+quarterly,2019-Q1,income_statement_gross_profit,pass,0.0,69.57315299999999,Receita = Custo + Lucro bruto
+quarterly,2019-Q2,balance_sheet_equation,pass,0.0,281.820445,Ativos = Passivos + Patrimônio
+quarterly,2019-Q2,income_statement_gross_profit,pass,0.0,72.32417199999999,Receita = Custo + Lucro bruto
+quarterly,2019-Q3,balance_sheet_equation,pass,0.0,297.976065,Ativos = Passivos + Patrimônio
+quarterly,2019-Q3,income_statement_gross_profit,pass,0.0,74.965171,Receita = Custo + Lucro bruto
+quarterly,2019-Q4,balance_sheet_equation,pass,0.0,279.808389,Ativos = Passivos + Patrimônio
+quarterly,2019-Q4,income_statement_gross_profit,pass,0.0,75.457278,Receita = Custo + Lucro bruto
+quarterly,2020-Q1,balance_sheet_equation,pass,0.0,354.29625599999997,Ativos = Passivos + Patrimônio
+quarterly,2020-Q1,income_statement_gross_profit,pass,0.0,74.404084,Receita = Custo + Lucro bruto
+quarterly,2020-Q2,balance_sheet_equation,pass,0.0,331.841434,Ativos = Passivos + Patrimônio
+quarterly,2020-Q2,income_statement_gross_profit,pass,0.0,86.41123999999999,Receita = Custo + Lucro bruto
+quarterly,2020-Q3,balance_sheet_equation,pass,0.0,331.367235,Ativos = Passivos + Patrimônio
+quarterly,2020-Q3,income_statement_gross_profit,pass,0.0,85.800332,Receita = Custo + Lucro bruto
+quarterly,2020-Q4,balance_sheet_equation,pass,0.0,307.65026,Ativos = Passivos + Patrimônio
+quarterly,2020-Q4,income_statement_gross_profit,pass,0.0,84.777773,Receita = Custo + Lucro bruto
+quarterly,2021-Q1,balance_sheet_equation,pass,0.0,315.574549,Ativos = Passivos + Patrimônio
+quarterly,2021-Q1,income_statement_gross_profit,pass,0.0,79.13635699999999,Receita = Custo + Lucro bruto
+quarterly,2021-Q2,balance_sheet_equation,pass,0.0,312.771192,Ativos = Passivos + Patrimônio
+quarterly,2021-Q2,income_statement_gross_profit,pass,0.0,83.788817,Receita = Custo + Lucro bruto
+quarterly,2021-Q3,balance_sheet_equation,pass,0.0,325.887706,Ativos = Passivos + Patrimônio
+quarterly,2021-Q3,income_statement_gross_profit,pass,0.0,88.182074,Receita = Custo + Lucro bruto
+quarterly,2021-Q4,balance_sheet_equation,pass,0.0,337.63947099999996,Ativos = Passivos + Patrimônio
+quarterly,2021-Q4,income_statement_gross_profit,pass,0.0,97.444998,Receita = Custo + Lucro bruto
+quarterly,2022-Q1,balance_sheet_equation,pass,0.0,337.74888999999996,Ativos = Passivos + Patrimônio
+quarterly,2022-Q1,income_statement_gross_profit,pass,0.0,93.32064199999999,Receita = Custo + Lucro bruto
+quarterly,2022-Q2,balance_sheet_equation,pass,0.0,339.080023,Ativos = Passivos + Patrimônio
+quarterly,2022-Q2,income_statement_gross_profit,pass,0.0,96.43439599999999,Receita = Custo + Lucro bruto
+quarterly,2022-Q3,balance_sheet_equation,pass,0.0,353.850037,Ativos = Passivos + Patrimônio
+quarterly,2022-Q3,income_statement_gross_profit,pass,0.0,102.821086,Receita = Custo + Lucro bruto
+quarterly,2022-Q4,balance_sheet_equation,pass,0.0,347.76359099999996,Ativos = Passivos + Patrimônio
+quarterly,2022-Q4,income_statement_gross_profit,pass,0.0,108.995566,Receita = Custo + Lucro bruto
+quarterly,2023-Q1,balance_sheet_equation,pass,0.0,338.20458299999996,Ativos = Passivos + Patrimônio
+quarterly,2023-Q1,income_statement_gross_profit,pass,0.0,99.565443,Receita = Custo + Lucro bruto
+quarterly,2023-Q2,balance_sheet_equation,pass,0.0,333.324946,Ativos = Passivos + Patrimônio
+quarterly,2023-Q2,income_statement_gross_profit,pass,0.0,100.366142,Receita = Custo + Lucro bruto
+quarterly,2023-Q3,balance_sheet_equation,pass,0.0,346.14444599999996,Ativos = Passivos + Patrimônio
+quarterly,2023-Q3,income_statement_gross_profit,pass,0.0,99.181696,Receita = Custo + Lucro bruto
+quarterly,2023-Q4,balance_sheet_equation,pass,0.0,348.10225299999996,Ativos = Passivos + Patrimônio
+quarterly,2023-Q4,income_statement_gross_profit,pass,0.0,101.88308699999999,Receita = Custo + Lucro bruto
+quarterly,2024-Q1,balance_sheet_equation,pass,0.0,363.595827,Ativos = Passivos + Patrimônio
+quarterly,2024-Q1,income_statement_gross_profit,pass,0.0,93.22055499999999,Receita = Custo + Lucro bruto
+quarterly,2024-Q2,balance_sheet_equation,pass,0.0,379.93152399999997,Ativos = Passivos + Patrimônio
+quarterly,2024-Q2,income_statement_gross_profit,pass,0.0,98.08658899999999,Receita = Custo + Lucro bruto
+quarterly,2024-Q3,balance_sheet_equation,pass,0.0,408.954232,Ativos = Passivos + Patrimônio
+quarterly,2024-Q3,income_statement_gross_profit,pass,0.0,106.04635599999999,Receita = Custo + Lucro bruto
+quarterly,2024-Q4,balance_sheet_equation,pass,0.0,416.80418599999996,Ativos = Passivos + Patrimônio
+quarterly,2024-Q4,income_statement_gross_profit,pass,0.0,110.311897,Receita = Custo + Lucro bruto
+quarterly,2025-Q1,balance_sheet_equation,pass,0.0,429.18566899999996,Ativos = Passivos + Patrimônio
+quarterly,2025-Q1,income_statement_gross_profit,pass,0.0,103.72555799999999,Receita = Custo + Lucro bruto
+quarterly,2025-Q2,balance_sheet_equation,pass,0.0,414.568112,Ativos = Passivos + Patrimônio
+quarterly,2025-Q2,income_statement_gross_profit,pass,0.0,107.502529,Receita = Custo + Lucro bruto
+quarterly,2025-Q3,balance_sheet_equation,pass,0.0,414.828033,Ativos = Passivos + Patrimônio
+quarterly,2025-Q3,income_statement_gross_profit,pass,0.0,107.420822,Receita = Custo + Lucro bruto
+quarterly,2025-Q4,balance_sheet_equation,pass,0.0,409.805162,Ativos = Passivos + Patrimônio
+quarterly,2025-Q4,income_statement_gross_profit,pass,0.0,108.688058,Receita = Custo + Lucro bruto
+quarterly,2026-Q1,balance_sheet_equation,pass,0.0,418.88280299999997,Ativos = Passivos + Patrimônio
+quarterly,2026-Q1,income_statement_gross_profit,pass,0.0,100.31874599999999,Receita = Custo + Lucro bruto
+quarterly,2026-Q2,balance_sheet_equation,pass,0.0,409.172953,Ativos = Passivos + Patrimônio
+quarterly,2026-Q2,income_statement_gross_profit,pass,0.0,107.388514,Receita = Custo + Lucro bruto

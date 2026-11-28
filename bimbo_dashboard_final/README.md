@@ -4,11 +4,11 @@ Aplicação da Sprint 3 (Projeto Integrador III) redesenhada como painel executi
 
 ## Execução
 
-Na raiz do projeto (Python 3.10+):
+Na raiz do repositório (Python 3.10+):
 
 ```powershell
-python -m pip install -r requirements.txt
-python -m streamlit run .\streamlit_app\app.py
+.\.venv\Scripts\python.exe -m pip install -r .\bimbo_dashboard_final\requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run .\bimbo_dashboard_final\streamlit_app\app.py
 ```
 
 Se `python` apontar para o atalho da Microsoft Store, use o caminho completo do interpretador instalado.
@@ -28,7 +28,7 @@ O logotipo fornecido está em `streamlit_app/assets/logo_bimbo.png` e aparece na
 | `streamlit_app/graficos.py` | Gráficos Altair padronizados |
 | `streamlit_app/metricas.py` | Metadados dos KPIs e cálculo de variação (funções puras) |
 | `streamlit_app/analise.py`, `data.py`, `sql.py` | Regras de negócio, acesso DuckDB e validação SQL (preservados) |
-| `.streamlit/config.toml` | Tema base do Streamlit |
+| `streamlit_app/.streamlit/config.toml` | Tema claro aplicado localmente e no Streamlit Community Cloud |
 
 ## Páginas
 
@@ -57,4 +57,4 @@ Cada variação é a diferença real contra o mesmo trimestre do ano anterior (p
 - O texto de metodologia fixa "73 trimestres, 1T2008–2T2026"; não é calculado a partir dos dados.
 - `validar_consulta_leitura` é uma validação lexical; a conexão DuckDB em memória não é aberta como somente leitura. Mantido como estava.
 - As linhas de referência 1,0x (liquidez, FCO/CapEx) e 3,0x (cobertura de juros) são os limiares já usados em `montar_diagnostico`.
-- O cartão de Receita TTM mostra a variação da própria receita TTM contra o ano anterior (2T2026: −0,9%), enquanto `crescimento_receita_aa_pct` na base é −0,1%; o diagnóstico original rotula esse último como "Receita TTM a/a". Mantido como está; vale confirmar a definição da coluna.
+- O cartão de Receita TTM mostra a variação da própria receita TTM contra o ano anterior (2T2026: −0,9%). O indicador `crescimento_receita_aa_pct` mede a receita do trimestre contra o mesmo trimestre do ano anterior (2T2026: −0,1%) e foi rotulado explicitamente dessa forma.

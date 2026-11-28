@@ -129,7 +129,7 @@ def montar_diagnostico(linha: pd.Series, medianas: pd.Series) -> pd.DataFrame:
             {
                 "Dimensão": "Crescimento",
                 "Leitura": _comparar(crescimento, medianas.get("crescimento_receita_aa_pct", math.nan)),
-                "Evidência": f"Receita TTM: {formatar_numero(crescimento)}% a/a",
+                "Evidência": f"Receita do trimestre: {formatar_numero(crescimento)}% a/a",
                 "Ressalva": "Variações nominais em MXN; não isolam inflação nem câmbio.",
             },
             {
@@ -187,7 +187,7 @@ def resumir_blocos_historicos(dados: pd.DataFrame) -> pd.DataFrame:
         linhas.append(
             {
                 "Bloco": rotulo,
-                "Crescimento mediano (%)": recorte["crescimento_receita_aa_pct"].median(),
+                "Crescimento trimestral mediano a/a (%)": recorte["crescimento_receita_aa_pct"].median(),
                 "ROA mediano (%)": recorte["roa_ttm_pct"].median(),
                 "ROE mediano (%)": recorte["roe_ttm_pct"].median(),
                 "Margem operacional mediana (%)": recorte["margem_operacional_ttm_pct"].median(),

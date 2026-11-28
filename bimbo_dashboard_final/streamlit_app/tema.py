@@ -28,12 +28,25 @@ CSS = f"""
 :root {{ --azul:{AZUL}; --azul-claro:{AZUL_CLARO}; --texto:{TEXTO}; --suave:{TEXTO_SUAVE};
         --borda:{BORDA}; --sup:{SUPERFICIE}; --alta:{ALTA}; --queda:{QUEDA}; --alerta:{ALERTA}; }}
 html, body, [class*="css"] {{ font-family:{FONTE}; }}
-.block-container {{ padding-top:1.2rem; padding-bottom:2rem; max-width:1500px; }}
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"] {{
+  background:#F7F9FC !important; color:var(--texto);
+}}
+[data-testid="stMainBlockContainer"], .block-container {{
+  padding-top:1.2rem !important; padding-bottom:2rem !important;
+  padding-left:clamp(1rem, 2.2vw, 3rem) !important;
+  padding-right:clamp(1rem, 2.2vw, 3rem) !important;
+  max-width:none !important; width:100% !important;
+}}
 header[data-testid="stHeader"] {{ background:transparent; }}
 
 /* Sidebar */
 section[data-testid="stSidebar"] {{ background:{SUPERFICIE}; border-right:1px solid var(--borda); }}
 section[data-testid="stSidebar"] .block-container {{ padding-top:1rem; }}
+section[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+section[data-testid="stSidebar"] [data-testid="stWidgetLabel"] p,
+section[data-testid="stSidebar"] [role="radiogroup"] p,
+section[data-testid="stSidebar"] label,
+section[data-testid="stSidebar"] small {{ color:var(--texto) !important; }}
 .sb-marca {{ display:flex; align-items:center; gap:.6rem; padding:.2rem 0 .8rem 0;
             border-bottom:1px solid var(--borda); margin-bottom:.8rem; }}
 .sb-marca img {{ max-height:38px; max-width:140px; }}
@@ -100,6 +113,7 @@ button[kind="primary"] {{ background:var(--azul); border-color:var(--azul); }}
 @media (max-width: 900px) {{
   .cab {{ flex-wrap:wrap; }} .cab .selo {{ margin-left:0; text-align:left; }}
   .kpi .valor {{ font-size:1.45rem; }}
+  [data-testid="stMainBlockContainer"], .block-container {{ padding-left:1rem !important; padding-right:1rem !important; }}
 }}
 </style>
 """

@@ -68,7 +68,7 @@ FROM verificacoes_qualidade GROUP BY escopo, situacao ORDER BY escopo, situacao;
 
 ROTULOS_GRAFICOS = {
     "receita_ttm_milhoes": "Receita TTM (MXN mi)",
-    "crescimento_receita_aa_pct": "Crescimento a/a (%)",
+    "crescimento_receita_aa_pct": "Receita trimestral a/a (%)",
     "margem_operacional_ttm_pct": "Margem operacional TTM (%)",
     "margem_liquida_ttm_pct": "Margem líquida TTM (%)",
     "roa_ttm_pct": "ROA TTM (%)",
@@ -139,7 +139,8 @@ def carregar_consulta(_conexao, consulta: str) -> pd.DataFrame:
 def tabela_formatada(dados: pd.DataFrame, casas: int = 1) -> pd.DataFrame:
     quadro = dados.copy()
     for coluna in quadro.select_dtypes(include="number").columns:
-        quadro[coluna] = quadro[coluna].map(lambda numero: formatar_numero(numero, casas))
+        casas_coluna = 0 if coluna == "Trimestres" else casas
+        quadro[coluna] = quadro[coluna].map(lambda numero: formatar_numero(numero, casas_coluna))
     return quadro
 
 
@@ -183,7 +184,14 @@ def painel_crescimento(dados, todos_dados, conexao, periodo) -> None:
     esquerda, direita = st.columns(2)
     with esquerda:
         grafico(dados, ["receita_ttm_milhoes"], "Receita TTM", unidade="MXN milhões", periodo=periodo)
-        grafico(dados, ["crescimento_receita_aa_pct"], "Crescimento da receita", "Variação nominal a/a.", "% a/a", periodo)
+        grafico(
+            dados,
+            ["crescimento_receita_aa_pct"],
+            "Crescimento trimestral da receita",
+            "Variação nominal do trimestre contra o mesmo trimestre do ano anterior.",
+            "% a/a",
+            periodo,
+        )
     with direita:
         grafico(
             dados,
@@ -222,7 +230,7 @@ def painel_liquidez(dados, linha, periodo) -> None:
     itens = [
         ("Liquidez corrente", f"{formatar_numero(valor_numerico(linha, 'liquidez_corrente'), 3)}x"),
         ("Liquidez seca", f"{formatar_numero(valor_numerico(linha, 'liquidez_seca'), 3)}x"),
-        ("Capital de giro", f"MXN {formatar_numero(valor_numerico(linha, 'capital_giro_milhoes'))} mi"),
+        ("Capital de giro (MXN mi)", formatar_numero(valor_numerico(linha, "capital_giro_milhoes"))),
         ("Ciclo de caixa", f"{formatar_numero(valor_numerico(linha, 'ciclo_conversao_caixa_dias'))} dias"),
     ]
     for coluna, (rotulo, texto) in zip(c, itens):
@@ -238,6 +246,7 @@ def painel_liquidez(dados, linha, periodo) -> None:
             dados,
             ["caixa_sobre_ativos_circulantes_pct", "contas_receber_sobre_ativos_circulantes_pct", "estoques_sobre_ativos_circulantes_pct"],
             "Composição dos ativos circulantes",
+            "As séries exibidas não totalizam 100%: outras contas do ativo circulante compõem o restante.",
             unidade="% dos ativos circulantes",
             periodo=periodo,
         )
@@ -275,7 +284,11 @@ def painel_caixa(dados, linha, periodo) -> None:
     c = st.columns(4)
     c[0].metric("Margem FCO", f"{formatar_numero(valor_numerico(linha, 'margem_ocf_ttm_pct'))}%", border=True)
     c[1].metric("Margem FCL", f"{formatar_numero(valor_numerico(linha, 'margem_fluxo_caixa_livre_ttm_pct'))}%", border=True)
-    c[2].metric("Fluxo de caixa livre", f"MXN {formatar_numero(valor_numerico(linha, 'fluxo_caixa_livre_ttm_milhoes'))} mi", border=True)
+    c[2].metric(
+        "Fluxo de caixa livre (MXN mi)",
+        formatar_numero(valor_numerico(linha, "fluxo_caixa_livre_ttm_milhoes")),
+        border=True,
+    )
     c[3].metric("FCO/CapEx", f"{formatar_numero(valor_numerico(linha, 'cobertura_ocf_capex_ttm'), 2)}x", border=True)
     esquerda, direita = st.columns(2)
     with esquerda:

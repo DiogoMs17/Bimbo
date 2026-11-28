@@ -24,8 +24,8 @@ INDICADORES = {
         "Soma da receita dos últimos quatro trimestres, em milhões de MXN nominais.",
     ),
     "crescimento": Indicador(
-        "crescimento_receita_aa_pct", "Crescimento da receita", "%", 1,
-        "Variação anual da receita TTM, em MXN nominais (não isola inflação nem câmbio).",
+        "crescimento_receita_aa_pct", "Receita trimestral — a/a", "%", 1,
+        "Variação da receita do trimestre contra o mesmo trimestre do ano anterior, em MXN nominais.",
     ),
     "margem_op": Indicador(
         "margem_operacional_ttm_pct", "Margem operacional", "%", 1,
